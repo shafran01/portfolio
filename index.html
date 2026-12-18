@@ -3,245 +3,304 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sasha Shafran — Portfolio</title>
-<meta name="claude:search" content="Portfolio website of a New York designer and art director, laid out like a high-end magazine spread on a white map. An opening spread pairs a contact-sheet grid of work with the designer's name, a statement and a small Klein-blue line that says I am crazy, you are lazy, give me the job. Projects sit around it as pages: an app, a game, websites, a poetry book, social media, graphic design, painting and illustration, joined by a blue route that a guide cursor follows. On phones it reads as one long issue.">
-<meta name="description" content="Sasha Shafran — designer and art director in New York. Products, brands, websites, books and images, from first idea to shipped code.">
-<meta property="og:title" content="Sasha Shafran — Design &amp; art direction">
-<meta property="og:description" content="Products, brands, websites, books and images, from first idea to shipped code.">
+<title>Sasha Shafran — Designer and director in NYC</title>
+<meta name="claude:search" content="Portfolio of Sasha Shafran, a designer and creative director in New York who offers social media management, targeting and paid ads, websites designed and coded, brand identity, print and creative direction. Sectioned one-page site in white and Klein blue with client work for 2B Management, SFCREATIVE, Rapha Elbaz, Delancey and Greene, Maison Anand 999, The Blank Page Magazine and Yuval Elbaz, social videos, live websites and a contact section.">
+<meta name="description" content="Sasha Shafran — designer and director in NYC. Social media management, targeting and paid ads, websites, brand identity, print and creative direction.">
+<meta property="og:title" content="Sasha Shafran — Designer and director in NYC">
+<meta property="og:description" content="Social media, paid ads, websites, brand and print. Planned, made and shipped by one person.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23002fa7'/><text x='32' y='44' font-family='Arial' font-weight='700' font-size='30' fill='white' text-anchor='middle'>SS</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<a class="skip" href="#door">Skip to the work</a>
+<a class="skip" href="#services">Skip to content</a>
 
-<header id="top">
-  <a class="mark" href="#hero" data-go="hero"><b>Sasha Shafran</b><span>Design &amp; art direction, New York</span></a>
-  <nav>
-    <button type="button" id="open-index" aria-haspopup="dialog">Contents</button>
-    <a href="#contact" data-go="contact">Contact</a>
+<header class="top">
+  <a class="name" href="#top">Sasha Shafran</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#services">Services</a>
+    <a href="#social">Social media</a>
+    <a href="#web">Websites</a>
+    <a href="#print">Print &amp; brand</a>
+    <a href="#contact">Contact</a>
   </nav>
+  <a class="btn hire" href="#contact">Hire me</a>
 </header>
 
-<main id="viewport">
-<div id="world">
-  <svg id="lines" aria-hidden="true"></svg>
+<!-- the line that flows down the page -->
+<div class="rail" aria-hidden="true"><i class="fill"></i><i class="head"></i></div>
 
-  <section id="hero" class="hero" data-x="1260" data-y="1000" data-w="2000" data-h="1120" aria-label="Introduction">
-    <div class="sheet" aria-label="Work at a glance">
-      <button type="button" data-open="1"><img src="img/demo-iris.webp" width="700" height="700" alt="DEMO"></button>
-      <button type="button" data-open="7"><img src="img/sm-2b.webp" width="281" height="500" alt="Social media for 2B Management"></button>
-      <i></i>
-      <button type="button" data-open="6"><img src="img/gd-embargo2.webp" width="600" height="800" alt="Embargo book cover"></button>
-      <button type="button" data-open="0"><img src="img/door-knobs.webp" width="1400" height="788" alt="Door"></button>
-      <button type="button" data-open="5"><img src="img/pt-untitled2.webp" width="556" height="700" alt="Painting"></button>
-      <button type="button" data-open="2"><img src="img/yuval-eye.webp" width="800" height="800" alt="Yuval Elbaz"></button>
-      <button type="button" data-open="7"><img src="img/sm-anand3.webp" width="440" height="600" alt="Social media for Maison Anand 999"></button>
-      <button type="button" data-open="4"><img src="img/il-girls1.webp" width="600" height="800" alt="Illustration"></button>
-      <button type="button" data-open="6"><img src="img/gd-venus.webp" width="541" height="700" alt="Venus poster"></button>
-      <button type="button" data-open="5"><img src="img/pt-dog.webp" width="525" height="700" alt="Dog, a painting"></button>
-      <button type="button" data-open="1"><img src="img/demo-eyes.webp" width="1200" height="591" alt="DEMO pattern"></button>
+<main id="top">
+
+  <section class="hero" data-label="Intro">
+    <p class="eyebrow">Design &amp; creative direction</p>
+    <h1>Designer and director in&nbsp;NYC.</h1>
+    <div class="hero-row">
+      <p class="lead">I run social media, set up the targeting and the ads, design the brand and the print, and code the website. One person for the whole pipeline, and I stay on it until it works.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#social">See the work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
     </div>
-    <p class="cap">Contact sheet: thirteen frames from nine projects. Click one to open its page.</p>
-    <div class="cover">
-      <p class="issue"><span>Portfolio</span><span>Issue 01</span><span>Winter 2026</span></p>
-      <h1>Sasha Shafran</h1>
-      <p class="deck">Designer and art director in New York. I take ideas all the way — from the first sketch to the brand, the interface, the interaction and the code that ships — and I care most about the details nobody asks for, because those are the ones people feel.</p>
-      <p class="slogan" aria-label="I am crazy, you are lazy, give me the job.">I am crazy,<br>you are lazy,<br>give me the job.</p>
-      <ol class="toc"></ol>
-      <p class="how"><span class="map-only">This issue is laid out as a map. Click anywhere to turn to the next page; the blue thread shows the way. Drag to wander, scroll or pinch to zoom.</span><span class="flow-only">Read on: one issue, nine pages.</span></p>
+    <p class="joke">I am crazy, you are lazy, give me the job.</p>
+    <div class="hero-media" aria-hidden="true">
+      <a href="#social" tabindex="-1"><video src="video/2b-1.mp4" muted loop playsinline preload="metadata"></video></a>
+      <a href="#social" tabindex="-1"><img src="img/rapha-reel.webp" width="708" height="1280" alt=""></a>
+      <a href="#web" tabindex="-1"><img src="img/web-door.webp" width="520" height="800" alt=""></a>
+    </div>
+    <div class="clients">
+      <p class="label">Clients &amp; projects</p>
+      <ul>
+        <li>2B Management</li><li>SFCREATIVE</li><li>Rapha Elbaz</li><li>Delancey &amp; Greene</li><li>Maison Anand 999</li><li>The Blank Page Magazine</li><li>Yuval Elbaz</li><li>Door</li>
+      </ul>
     </div>
   </section>
 
-  <!-- 01 -->
-  <article class="stop" id="door" data-n="01" data-name="Door" data-x="520" data-y="300" data-w="1020" data-h="680" tabindex="0">
-    <header class="tag"><p class="kicker"><span class="no">01</span>Product &amp; brand, 2026</p><h2>Door</h2></header>
-    <div class="board">
-      <figure style="left:0;top:150px;width:560px"><img src="img/door-type.webp" width="1400" height="788" alt="Door type specimen: Nyght Serif, League Gothic and a 17 minute wait readout" loading="lazy"><figcaption>Type system. Nyght Serif with League Gothic numerals.</figcaption></figure>
-      <figure style="left:620px;top:20px;width:300px" class="cut"><img src="img/door-knob.webp" width="512" height="512" alt="Gold doorknob with a keyhole, the Door logo" loading="lazy"><figcaption>The mark: one gold doorknob.</figcaption></figure>
-      <figure style="left:520px;top:420px;width:460px"><img src="img/door-knobs.webp" width="1400" height="788" alt="Wall of gold doorknobs" loading="lazy"><figcaption>Brand pattern.</figcaption></figure>
+  <section class="sec" id="services" data-label="Services">
+    <header class="sec-head">
+      <p class="num">01</p>
+      <h2>What you can hire me for</h2>
+      <p class="intro">From the first post to the finished website. Take one piece or the whole thing.</p>
+    </header>
+    <ol class="services">
+      <li>
+        <h3>Social media management</h3>
+        <p>Strategy, content calendars, Reels and Stories, captions, community and newsletters. Accounts that look like the brand and post on schedule.</p>
+      </li>
+      <li>
+        <h3>Targeting &amp; paid ads</h3>
+        <p>Audience research, paid social campaigns, ad creative in every format, testing and reporting, so the budget goes to the people who buy.</p>
+      </li>
+      <li>
+        <h3>Websites, designed and coded</h3>
+        <p>UX, UI and front end. I design the site and write the code: HTML, CSS, JavaScript and Next.js, with Supabase when it needs a back end. Then I launch it and keep it running.</p>
+      </li>
+      <li>
+        <h3>Brand identity</h3>
+        <p>Logos, type systems, colour and guidelines, plus the templates your team actually uses.</p>
+      </li>
+      <li>
+        <h3>Print &amp; editorial</h3>
+        <p>Magazines, books, covers and posters, set up for print and delivered on press deadlines.</p>
+      </li>
+      <li>
+        <h3>Creative direction</h3>
+        <p>Concepts, campaigns and art direction that keep every channel telling one story.</p>
+      </li>
+    </ol>
+    <div class="ethic">
+      <h3>How I work</h3>
+      <ul>
+        <li><b>End to end.</b> Strategy, design, code and posting sit with one person, so nothing gets lost between them.</li>
+        <li><b>On time.</b> Deadlines are deadlines. You get a schedule on day one and the work on the day.</li>
+        <li><b>Every post has a job.</b> Reach, saves, clicks or sales. I plan for it and check whether it worked.</li>
+        <li><b>Whatever it takes.</b> If a project needs a new tool, I learn it that week.</li>
+      </ul>
     </div>
-    <div class="more">
-      <p class="lede">How long is the line? Timed by the people standing in it.</p>
-      <p>Door is a live product for New York nightlife. I took it from a question asked at a club door to a shipped app: product definition, brand, interface and the code underneath.</p>
-      <p>The system trusts the crowd but stays honest. Reports expire after an hour, photos fade, check-ins time out — so what you see is always tonight. The identity is a single object, a gold doorknob, carried through the type, the motion and every screen.</p>
-      <dl><dt>Role</dt><dd>Design lead — concept, brand, UX/UI, front end</dd><dt>Built with</dt><dd>Next.js, Supabase</dd><dt>Year</dt><dd>2026</dd></dl>
-      <a class="visit" href="https://door-iota.vercel.app" target="_blank" rel="noopener">Open Door <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
+  </section>
 
-  <!-- 02 -->
-  <article class="stop" id="demo" data-n="02" data-name="DEMO" data-x="120" data-y="1330" data-w="980" data-h="660" tabindex="0">
-    <header class="tag"><p class="kicker"><span class="no">02</span>Game &amp; identity, 2026</p><h2>DEMO</h2></header>
-    <div class="board">
-      <figure style="left:0;top:150px;width:470px"><img src="img/demo-logo.webp" width="1200" height="600" alt="DEMO wordmark: the O is an eye" loading="lazy"><figcaption>Wordmark. The O is an eye.</figcaption></figure>
-      <figure style="left:540px;top:20px;width:280px" class="cut"><img src="img/demo-iris.webp" width="700" height="700" alt="A large hazel iris" loading="lazy"><figcaption>One iris per chapter.</figcaption></figure>
-      <figure style="left:60px;top:440px;width:410px"><img src="img/demo-eyes.webp" width="1200" height="591" alt="A field of hazel eyes" loading="lazy"><figcaption>Pattern.</figcaption></figure>
-      <figure style="left:560px;top:370px;width:300px" class="dark"><img src="img/demo-figure.webp" width="800" height="634" alt="White brush-painted figure" loading="lazy"><figcaption>Painted interface.</figcaption></figure>
-    </div>
-    <div class="more">
-      <p class="lede">Where the truth lies.</p>
-      <p>A browser game about how easily opinions are handed to us: four exercises in governing yourself, and then someone hands you a party to hate. I wrote it, designed it and built it.</p>
-      <p>The whole identity rests on one decision — the O in DEMO is an eye — and that eye becomes the system. Each chapter has its own iris: The Pause, The Rewrite, The Window and The Free Things. Brush-painted marks make up the interface.</p>
-      <dl><dt>Role</dt><dd>Writing, game design, identity, build</dd><dt>Type</dt><dd>Nyght Serif</dd><dt>Year</dt><dd>2026</dd></dl>
-      <a class="visit" href="https://shafran01.github.io/DEMO/" target="_blank" rel="noopener">Play DEMO <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
+  <section class="sec" id="social" data-label="Social media">
+    <header class="sec-head">
+      <p class="num">02</p>
+      <h2>Social media</h2>
+      <p class="intro">Content, management and paid reach for agencies, fashion, art and jewellery brands.</p>
+    </header>
 
-  <!-- 03 -->
-  <article class="stop" id="yuval" data-n="03" data-name="Yuval Elbaz" data-x="480" data-y="2240" data-w="1020" data-h="640" tabindex="0">
-    <header class="tag"><p class="kicker"><span class="no">03</span>Website, English &amp; Hebrew, 2026</p><h2>Yuval Elbaz</h2></header>
-    <div class="board">
-      <figure style="left:0;top:150px;width:360px"><img src="img/yuval-eye.webp" width="800" height="800" alt="A glass eye on a pale ground, the site's guide character" loading="lazy"><figcaption>The guide: an eye that walks with you.</figcaption></figure>
-      <figure style="left:420px;top:170px;width:330px" class="cut ink"><img src="img/yuval-croc.webp" width="700" height="464" alt="Hand-drawn crocodile" loading="lazy"><figcaption>Drawn animals you can drag.</figcaption></figure>
-      <figure style="left:800px;top:60px;width:200px" class="cut ink"><img src="img/yuval-sun.webp" width="600" height="547" alt="Hand-drawn black sun" loading="lazy"></figure>
-      <figure style="left:520px;top:430px;width:180px" class="cut ink"><img src="img/yuval-bird.webp" width="500" height="480" alt="Hand-drawn black bird" loading="lazy"></figure>
-    </div>
-    <div class="more">
-      <p class="lede">Therapy for children and teenagers.</p>
-      <p>A bilingual website for Yuval Elbaz, who offers relational, psychodynamic therapy. The brief was trust for parents and warmth for kids — without anything that looks like a clinic.</p>
-      <p>An eye character walks with you as you scroll, acts out feelings and blinks when poked. Hand-drawn animals can be dragged, circles pressed, and getting in touch means filling in a letter. English and Hebrew throughout, with right-to-left done properly.</p>
-      <dl><dt>Role</dt><dd>Art direction, illustration, design, build</dd><dt>Languages</dt><dd>English, Hebrew</dd><dt>Year</dt><dd>2026</dd></dl>
-      <a class="visit" href="https://shafran01.github.io/yuval-elbaz-site/" target="_blank" rel="noopener">Visit the site <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
+    <article class="case">
+      <div class="case-text">
+        <h3>2B Management</h3>
+        <p class="role">Content creator · talent agency</p>
+        <p>Curated and edited the agency’s social content around the work of photographers including Luigi &amp; Iango, Matthew Brookes and Ellen von Unwerth. Stories, posts and motion, made to the agency’s standard.</p>
+        <ul class="tags"><li>Stories</li><li>Motion</li><li>Editing</li><li>Curation</li></ul>
+      </div>
+      <div class="media">
+        <figure class="phone"><video src="video/2b-1.mp4" muted loop playsinline preload="metadata" aria-label="2B Management story, motion collage of photographers' work"></video><figcaption>Story, motion</figcaption></figure>
+        <figure class="phone"><video src="video/2b-2.mp4" muted loop playsinline preload="metadata" aria-label="2B Management story featuring a magazine cover"></video><figcaption>Story, motion</figcaption></figure>
+      </div>
+    </article>
 
-  <!-- 05 -->
-  <article class="stop" id="drawing" data-n="05" data-name="Illustration" data-x="2960" data-y="2280" data-w="980" data-h="660" tabindex="0">
-    <header class="tag"><p class="kicker"><span class="no">05</span>Ink on paper</p><h2>Illustration</h2></header>
-    <div class="board">
-      <figure style="left:0;top:140px;width:220px"><img src="img/il-girls1.webp" width="600" height="800" alt="Ink drawing of girls in a sketchbook" loading="lazy"></figure>
-      <figure style="left:245px;top:180px;width:220px"><img src="img/il-girls2.webp" width="600" height="800" alt="Ink drawing of girls in a sketchbook" loading="lazy"></figure>
-      <figure style="left:490px;top:140px;width:220px"><img src="img/il-girls3.webp" width="600" height="800" alt="Ink drawing of girls in a sketchbook" loading="lazy"></figure>
-      <figure style="left:735px;top:180px;width:220px"><img src="img/il-girls4.webp" width="600" height="800" alt="Ink drawing of girls in a sketchbook" loading="lazy"><figcaption>From the series Girls.</figcaption></figure>
-    </div>
-    <div class="more">
-      <p class="lede">Drawing is where I think.</p>
-      <p>Girls is an ongoing series of fast ink drawings — sitting, leaning, waiting, dressing — made without corrections. The same hand draws the animals on Yuval’s site and the marks in the poetry book: illustration isn’t a separate department, it runs through everything I make.</p>
-      <dl><dt>Medium</dt><dd>Ink on paper</dd></dl>
-    </div>
-  </article>
+    <article class="case">
+      <div class="case-text">
+        <h3>Rapha Elbaz</h3>
+        <p class="role">Social media assistant · architecture &amp; design</p>
+        <p>Ran the brand’s Instagram: content strategy built around his creative identity and audience, Reels, visuals and marketing materials. The result was strong organic engagement and a wider reach for the account.</p>
+        <ul class="tags"><li>Account management</li><li>Content strategy</li><li>Reels</li><li>Growth</li></ul>
+      </div>
+      <div class="media">
+        <figure class="phone"><img src="img/rapha-reel.webp" width="708" height="1280" alt="Rapha Elbaz Reel: some people decorate apartments, others curate a life" loading="lazy"><figcaption>Reel</figcaption></figure>
+        <figure class="phone"><img src="img/rapha-profile.webp" width="647" height="1400" alt="Rapha Elbaz Instagram profile" loading="lazy"><figcaption>Profile</figcaption></figure>
+        <figure class="phone"><img src="img/rapha-grid.webp" width="405" height="864" alt="Rapha Elbaz Instagram grid" loading="lazy"><figcaption>Grid</figcaption></figure>
+      </div>
+    </article>
 
-  <!-- 06 -->
-  <article class="stop" id="painting" data-n="06" data-name="Painting" data-x="3540" data-y="1280" data-w="900" data-h="740" tabindex="0">
-    <header class="tag"><p class="kicker"><span class="no">06</span>Acrylic on wood and canvas</p><h2>Painting</h2></header>
-    <div class="board">
-      <figure style="left:0;top:140px;width:200px" class="cut"><img src="img/pt-star1.webp" width="525" height="700" alt="Star 1, a figure painted on a star-shaped panel" loading="lazy"><figcaption>Star 1</figcaption></figure>
-      <figure style="left:220px;top:140px;width:200px" class="cut"><img src="img/pt-star2.webp" width="525" height="700" alt="Star 2, a figure painted on a star-shaped panel" loading="lazy"><figcaption>Star 2</figcaption></figure>
-      <figure style="left:440px;top:140px;width:200px"><img src="img/pt-untitled1.webp" width="555" height="700" alt="Painting of a seated nude on black" loading="lazy"></figure>
-      <figure style="left:660px;top:140px;width:200px" class="cut"><img src="img/pt-dog.webp" width="525" height="700" alt="Dog, a painting with the words Evil doggi wants to" loading="lazy"><figcaption>Dog</figcaption></figure>
-      <figure style="left:0;top:450px;width:200px"><img src="img/pt-patriot.webp" width="525" height="700" alt="Painting of small figures on black" loading="lazy"></figure>
-      <figure style="left:220px;top:450px;width:200px"><img src="img/pt-untitled2.webp" width="556" height="700" alt="Painting of a nude on red" loading="lazy"></figure>
-      <figure style="left:440px;top:450px;width:180px" class="cut"><img src="img/pt-parrot.webp" width="454" height="600" alt="Abstract painting in blue and red" loading="lazy"></figure>
-      <figure style="left:650px;top:470px;width:220px" class="cut"><img src="img/pt-chick.webp" width="630" height="652" alt="Painting in deep blue" loading="lazy"></figure>
-    </div>
-    <div class="more">
-      <p class="lede">Where colour gets tested first.</p>
-      <p>Bodies, stars and animals in acrylic: Star 1 and Star 2 on cut wood, the rest on canvas — two Untitled, MIM-104 Patriot, Dog, Parrot and Chick. Painting is where I try colour and composition before they ever reach a screen.</p>
-      <dl><dt>Medium</dt><dd>Acrylic on wood, acrylic on canvas</dd></dl>
-    </div>
-  </article>
+    <article class="case">
+      <div class="case-text">
+        <h3>SFCREATIVE</h3>
+        <p class="role">Social &amp; newsletters · creative agency</p>
+        <p>Full-cycle social media and newsletters for a creative agency: planning, design and posting, showing its talent’s projects as they happened.</p>
+        <ul class="tags"><li>Full cycle</li><li>Newsletters</li><li>Talent promotion</li></ul>
+      </div>
+      <div class="media">
+        <figure class="phone"><img src="img/sfc-post.webp" width="404" height="720" alt="SFCREATIVE story" loading="lazy"><figcaption>Story</figcaption></figure>
+      </div>
+    </article>
 
-  <!-- 07 -->
-  <article class="stop" id="graphic" data-n="07" data-name="Graphic design" data-x="3400" data-y="300" data-w="1000" data-h="780" tabindex="0">
-    <header class="tag"><p class="kicker"><span class="no">07</span>Magazine, books, posters</p><h2>Graphic design</h2></header>
-    <div class="board">
-      <figure style="left:0;top:150px;width:520px"><img src="img/gd-blank.webp" width="1400" height="906" alt="Ten covers of The Blank Page Magazine" loading="lazy"><figcaption>The Blank Page Magazine, ten issues.</figcaption></figure>
-      <figure style="left:570px;top:120px;width:420px" class="cut"><img src="img/gd-embargo.webp" width="1000" height="750" alt="Magenta cloth-bound book, Embargo" loading="lazy"><figcaption>Embargo, book cover.</figcaption></figure>
-      <figure style="left:0;top:530px;width:400px"><img src="img/gd-johns3.webp" width="1000" height="563" alt="16 Johns drawings laid out on the floor" loading="lazy"><figcaption>16 Johns, limited-edition book.</figcaption></figure>
-      <figure style="left:450px;top:480px;width:200px"><img src="img/gd-venus.webp" width="541" height="700" alt="Venus, Fire, Desire poster in blue" loading="lazy"><figcaption>Venus, poster.</figcaption></figure>
-      <figure style="left:690px;top:480px;width:200px"><img src="img/gd-church.webp" width="675" height="900" alt="Church poster with a stained-glass cross" loading="lazy"><figcaption>Church, poster.</figcaption></figure>
-    </div>
-    <div class="more">
-      <p class="lede">Print that holds its ground.</p>
-      <h3>The Blank Page Magazine</h3>
-      <p>A magazine of art, identity and emotion directed by photographer Eric James Guillemain. I designed ten issues, ran the launch campaigns on social and kept the website current.</p>
-      <h3>16 Johns</h3>
-      <p>An art-direction project about John, a character drawn from “John” by Desireless, who stands for people, events and experiences. The sixteen Johns became a book, designed and published in a limited edition.</p>
-      <h3>Embargo</h3>
-      <p>A cover for an imaginary book, “Ukrainian Books Go on the Top Shelf Because They Are Harder to Get”, about the centuries-long repression of the Ukrainian language in the Russian Empire and in Russia today.</p>
-      <h3>Venus &amp; Church</h3>
-      <p>Two posters. Venus follows the Venus of Hohle Fels into a present that holds femininity to new standards. Church announces a Mass in a royal chapel: a tracery from Sainte-Chapelle overlaps the text box to form a cross.</p>
-      <dl><dt>Tools</dt><dd>InDesign, Illustrator, Photoshop</dd></dl>
-    </div>
-  </article>
+    <article class="case">
+      <div class="case-text">
+        <h3>Delancey &amp; Greene</h3>
+        <p class="role">Social design · art business</p>
+        <p>A feed for an art business: laconic, high-contrast and big type, designed to stop the scroll. One system across collections, exhibitions and editorials.</p>
+        <ul class="tags"><li>Feed design</li><li>Templates</li><li>Art direction</li></ul>
+      </div>
+      <div class="media squares">
+        <figure><img src="img/dg-reawakening.webp" width="800" height="800" alt="Delancey &amp; Greene post: Re-awakening fashion" loading="lazy"></figure>
+        <figure><img src="img/dg-sleeping.webp" width="800" height="800" alt="Delancey &amp; Greene post: Sleeping Beauties, Reawakening Fashion" loading="lazy"></figure>
+        <figure><img src="img/dg-giants.webp" width="800" height="800" alt="Delancey &amp; Greene post: Giant Conversations" loading="lazy"></figure>
+        <figure><img src="img/dg-hatoum.webp" width="800" height="800" alt="Delancey &amp; Greene post: Mona Hatoum" loading="lazy"></figure>
+      </div>
+    </article>
 
-  <!-- 08 -->
-  <article class="stop" id="social" data-n="08" data-name="Social media" data-x="2320" data-y="80" data-w="940" data-h="780" tabindex="0">
-    <header class="tag"><p class="kicker"><span class="no">08</span>Fashion, art &amp; jewellery</p><h2>Social media</h2></header>
-    <div class="board">
-      <figure style="left:0;top:150px;width:170px"><img src="img/sm-2b.webp" width="281" height="500" alt="2B Management story: a portrait with a blue eye collage" loading="lazy"><figcaption>2B Management</figcaption></figure>
-      <figure style="left:195px;top:180px;width:170px"><img src="img/sm-sf1.webp" width="281" height="500" alt="SFCREATIVE story" loading="lazy"><figcaption>SFCREATIVE</figcaption></figure>
-      <figure style="left:390px;top:150px;width:170px"><img src="img/sm-rapha.webp" width="332" height="600" alt="Rapha Elbaz reel" loading="lazy"><figcaption>Rapha Elbaz</figcaption></figure>
-      <figure style="left:600px;top:150px;width:320px"><img src="img/sm-dg1.webp" width="700" height="700" alt="Delancey &amp; Greene post: Re-awakening fashion" loading="lazy"><figcaption>Delancey &amp; Greene</figcaption></figure>
-      <figure style="left:600px;top:530px;width:220px" class="cut"><img src="img/sm-anand1.webp" width="620" height="700" alt="Anand Jewels 999 gold pendant on a navy box" loading="lazy"><figcaption>Maison Anand 999</figcaption></figure>
-    </div>
-    <div class="more">
-      <p class="lede">Content that stops the thumb.</p>
-      <h3>SFCREATIVE</h3><p>Full-cycle social media and newsletters for a creative agency, showing its talent’s projects.</p>
-      <h3>2B Management</h3><p>Curated and edited the agency’s social content around photographers including Luigi &amp; Iango, Matthew Brookes and Ellen von Unwerth.</p>
-      <h3>Rapha Elbaz</h3><p>Ran the brand’s Instagram: content strategy, Reels and visuals that grew engagement and reach organically.</p>
-      <h3>Delancey &amp; Greene</h3><p>Social design for an art business — laconic, high-contrast and voluminous, built to catch attention.</p>
-      <h3>Maison Anand 999</h3><p>Graphic videos, animation and the logotype for a jewellery house worn by celebrities including Madonna, plus the website for its commercial debut.</p>
-    </div>
-  </article>
+    <article class="case">
+      <div class="case-text">
+        <h3>Maison Anand 999</h3>
+        <p class="role">Content, logotype &amp; website · fine jewellery</p>
+        <p>Graphic videos, animation and the logotype for a jewellery house whose pieces have been worn by Madonna, plus the website for its commercial debut.</p>
+        <ul class="tags"><li>Logotype</li><li>Animation</li><li>Content</li><li>Website</li></ul>
+      </div>
+      <div class="media">
+        <figure class="phone"><img src="img/anand-madonna.webp" width="587" height="800" alt="Madonna wearing Anand Jewels" loading="lazy"><figcaption>Worn by Madonna</figcaption></figure>
+        <figure class="phone"><img src="img/anand-pendant.webp" width="709" height="800" alt="Anand Jewels 999 gold pendant on a navy box with the logotype" loading="lazy"><figcaption>Logotype on packaging</figcaption></figure>
+        <figure class="phone"><img src="img/anand-coins.webp" width="406" height="720" alt="Maison Anand 999 gold coins" loading="lazy"><figcaption>Story</figcaption></figure>
+      </div>
+    </article>
+  </section>
 
-  <!-- 09 -->
-  <section class="stop end" id="contact" data-n="09" data-name="Say hi" data-x="1580" data-y="60" data-w="620" data-h="860" tabindex="0">
-    <header class="tag"><p class="kicker"><span class="no">09</span>The last page</p><h2>Say hi</h2></header>
-    <div class="flow">
-      <p class="q">Wait!</p>
-      <p class="box">Did you find what you were looking for?</p>
-      <div class="fork"><p class="box">Yes</p><p class="box">No</p></div>
-      <p class="box">Give me the job anyway.</p>
-      <div class="reach">
-        <a href="mailto:shafranoleksandra@gmail.com">shafranoleksandra@gmail.com</a>
-        <a href="tel:+13473148384">(347) 314 8384</a>
-        <button type="button" class="copy" data-copy="shafranoleksandra@gmail.com">Copy email</button>
+  <section class="sec" id="web" data-label="Websites">
+    <header class="sec-head">
+      <p class="num">03</p>
+      <h2>Websites, designed and coded</h2>
+      <p class="intro">Live sites, built by me from the first wireframe to the last commit.</p>
+    </header>
+
+    <article class="site">
+      <div class="shots">
+        <figure class="phone big"><img src="img/web-door.webp" width="520" height="800" alt="Door app: tonight's clubs with minutes in line" loading="lazy"></figure>
+        <figure class="flat"><img src="img/door-type.webp" width="1400" height="788" alt="Door type system" loading="lazy"><figcaption>Type system</figcaption></figure>
+      </div>
+      <div class="case-text">
+        <h3>Door</h3>
+        <p class="role">Product · brand · app · 2026</p>
+        <p>A live nightlife product for New York that shows how long the line is, timed by the people standing in it. I defined the product, designed the brand and the interface, and built it.</p>
+        <ul class="tags"><li>Product</li><li>Brand</li><li>UX/UI</li><li>Next.js</li><li>Supabase</li></ul>
+        <a class="visit" href="https://door-iota.vercel.app" target="_blank" rel="noopener">Open the app ↗</a>
+      </div>
+    </article>
+
+    <article class="site">
+      <div class="shots">
+        <figure class="browser"><span class="bar"><i></i><i></i><i></i><em>yuval-elbaz-site</em></span><img src="img/web-yuval.webp" width="1280" height="800" alt="Yuval Elbaz website home page in Hebrew" loading="lazy"></figure>
+      </div>
+      <div class="case-text">
+        <h3>Yuval Elbaz</h3>
+        <p class="role">Client website · English &amp; Hebrew · 2026</p>
+        <p>A bilingual site for a child and teen therapist. The brief was to earn parents’ trust without looking like a clinic. It has a hand-drawn identity, interactive characters, a contact form written as a letter, and full right-to-left support.</p>
+        <ul class="tags"><li>Art direction</li><li>Illustration</li><li>Design</li><li>Front end</li><li>RTL</li></ul>
+        <a class="visit" href="https://shafran01.github.io/yuval-elbaz-site/" target="_blank" rel="noopener">Visit the site ↗</a>
+      </div>
+    </article>
+
+    <article class="site">
+      <div class="shots">
+        <figure class="browser"><span class="bar"><i></i><i></i><i></i><em>DEMO</em></span><img src="img/web-demo.webp" width="1280" height="800" alt="DEMO start screen" loading="lazy"></figure>
+      </div>
+      <div class="case-text">
+        <h3>DEMO</h3>
+        <p class="role">Interactive web experience · 2026</p>
+        <p>A browser experience in four exercises about how opinions get handed to us. I did the writing, the identity, the interaction design and the build.</p>
+        <ul class="tags"><li>Concept</li><li>Identity</li><li>Interaction</li><li>Build</li></ul>
+        <a class="visit" href="https://shafran01.github.io/DEMO/" target="_blank" rel="noopener">Try it ↗</a>
+      </div>
+    </article>
+
+    <p class="also">Also built and maintained: the commercial website for Maison Anand 999 and the website for The Blank Page Magazine.</p>
+  </section>
+
+  <section class="sec" id="print" data-label="Print & brand">
+    <header class="sec-head">
+      <p class="num">04</p>
+      <h2>Print, editorial &amp; brand</h2>
+      <p class="intro">Magazines, books and posters, designed for print and on deadline.</p>
+    </header>
+    <div class="print">
+      <article class="p-wide">
+        <img src="img/blank-covers.webp" width="1400" height="906" alt="Ten covers of The Blank Page Magazine" loading="lazy">
+        <h3>The Blank Page Magazine</h3>
+        <p>I designed all ten issues of a magazine of art, identity and emotion directed by photographer Eric James Guillemain. I also ran the launch campaigns on social and kept the website up to date.</p>
+      </article>
+      <article>
+        <img src="img/embargo-mock.webp" width="1096" height="814" alt="Embargo, magenta cloth-bound book" loading="lazy">
+        <h3>Embargo</h3>
+        <p>A book cover about the centuries-long repression of the Ukrainian language.</p>
+      </article>
+      <article>
+        <img src="img/johns-strip.webp" width="1242" height="802" alt="16 Johns book pages" loading="lazy">
+        <h3>16 Johns</h3>
+        <p>An art-direction project that became a limited-edition book, designed and published.</p>
+      </article>
+      <article>
+        <img src="img/venus.webp" width="612" height="792" alt="Venus, Fire, Desire poster in Klein blue" loading="lazy">
+        <h3>Venus</h3>
+        <p>A poster on how the image of Venus has changed, from Hohle Fels to now.</p>
+      </article>
+      <article>
+        <img src="img/church.webp" width="1050" height="1400" alt="Church poster: a stained-glass tracery forms a cross with the text box" loading="lazy">
+        <h3>Church</h3>
+        <p>A poster for a Mass in a royal chapel. A tracery from Sainte-Chapelle overlaps the text box to make a cross.</p>
+      </article>
+    </div>
+    <div class="paint">
+      <p><b>Off the clock, I paint.</b> Acrylic on canvas and wood. It keeps my eye for colour sharp.</p>
+      <div>
+        <img src="img/pt-dog.webp" width="600" height="800" alt="Dog, acrylic on canvas" loading="lazy">
+        <img src="img/pt-parrot.webp" width="506" height="668" alt="Parrot, acrylic on canvas" loading="lazy">
+        <img src="img/pt-chick.webp" width="630" height="652" alt="Chick, acrylic on canvas" loading="lazy">
       </div>
     </div>
   </section>
 
-  <aside class="legend" data-x="160" data-y="3000" aria-hidden="true">
-    <b>How to read this issue</b>
-    <span><i class="k-route"></i>The route, page to page</span>
-    <span><i class="k-seen"></i>Pages you’ve read</span>
-    <span>Click anywhere to turn the page.</span>
-  </aside>
-  <div class="compass" data-x="4200" data-y="2980" aria-hidden="true"><span>N</span><i></i><em>is for next</em></div>
-</div>
+  <section class="sec contact" id="contact" data-label="Contact">
+    <header class="sec-head">
+      <p class="num">05</p>
+      <h2>Let’s work.</h2>
+      <p class="intro">Tell me what you need: a month of content, an ad campaign, a website or all three.</p>
+    </header>
+    <div class="reach">
+      <a class="mail" href="mailto:shafranoleksandra@gmail.com">shafranoleksandra@gmail.com</a>
+      <div class="reach-row">
+        <a class="btn" href="mailto:shafranoleksandra@gmail.com?subject=Project%20for%20Sasha">Email me</a>
+        <button type="button" class="btn ghost copy" data-copy="shafranoleksandra@gmail.com">Copy email</button>
+        <a class="phone-no" href="tel:+13473148384">(347) 314 8384</a>
+      </div>
+    </div>
+    <div class="flow" aria-label="A short flowchart">
+      <p class="q">Wait!</p>
+      <p class="box">Did you find what you were looking for?</p>
+      <div class="fork"><p class="box">Yes</p><p class="box">No</p></div>
+      <p class="box blue">Give me the job anyway.</p>
+    </div>
+  </section>
 </main>
 
-<div id="route" aria-label="Route">
-  <button type="button" id="prev" aria-label="Previous page">←</button>
-  <button type="button" id="where"><span id="where-n">00</span><span id="where-t">Cover</span></button>
-  <button type="button" id="next" aria-label="Next page">→</button>
-  <button type="button" id="overview">Whole map</button>
-</div>
+<footer class="foot">
+  <span>© 2026 Sasha Shafran</span>
+  <span>Designer and director in NYC</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
 
-<aside id="drawer" aria-hidden="true" aria-labelledby="d-title" tabindex="-1">
-  <button type="button" id="d-close" aria-label="Close">Close</button>
-  <p id="d-no"></p>
-  <h2 id="d-title"></h2>
-  <p id="d-kind"></p>
-  <div id="d-body" class="more"></div>
-  <div id="d-pics"></div>
-  <button type="button" id="d-next"></button>
-</aside>
-
-<div id="index" role="dialog" aria-modal="true" aria-label="Contents" hidden>
-  <button type="button" id="i-close">Close</button>
-  <p class="i-head">Contents</p>
-  <ol id="i-list"></ol>
-</div>
-
-<div id="cursor" class="hide" aria-hidden="true"><i class="dot"></i><i class="ring"></i><span class="label"></span></div>
-<svg id="thread" aria-hidden="true"><path id="t-path"/><circle id="t-end" r="6"/><text id="t-text"></text></svg>
 <p id="toast" role="status"></p>
-
 <script src="js/site.js"></script>
 </body>
 </html>
