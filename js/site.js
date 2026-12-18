@@ -26,23 +26,20 @@ function show() {
   if (small.matches && page.id !== 'home') page.scrollIntoView();
   else scrollTo(0, 0);
 }
-// live sites: desktop sites render at 1280 wide and are scaled down to fit;
-// the Door app renders at phone size. On phones, both just fill the width.
+// live sites run at their real size (no scaling, so every tap lands):
+// desktop sites get a wide window, the Door app a phone-width one.
 function fit() {
   document.querySelectorAll('.page.on .site').forEach(box => {
     const f = box.firstElementChild;
-    const availW = Math.min(box.parentElement.clientWidth - 40, 980);
-    let W, H, s;
-    if (small.matches) { W = box.parentElement.clientWidth - 36; H = Math.round(innerHeight * .78); s = 1; }
+    const room = box.closest('.page').clientWidth - 48;
+    let W, H;
+    if (small.matches) { W = room + 12; H = Math.round(innerHeight * .78); }
     else if (box.classList.contains('phone')) {
-      // several phones side by side share the width
       const n = box.parentElement.querySelectorAll(':scope > .site.phone').length;
-      const room = (box.parentElement.parentElement.clientWidth - 48 - 22 * (n - 1)) / n;
-      W = 390; H = 844; s = Math.min(innerHeight * .74 / H, room / W, 1);
-    }
-    else { W = 1280; H = 800; s = Math.min(availW / W, innerHeight * .68 / H, 1); }
-    f.style.width = W + 'px'; f.style.height = H + 'px'; f.style.transform = `scale(${s})`;
-    box.style.width = Math.round(W * s) + 'px'; box.style.height = Math.round(H * s) + 'px';
+      W = Math.min(375, Math.floor((room - 22 * (n - 1)) / n)); H = Math.round(Math.min(innerHeight * .78, 780));
+    } else { W = Math.min(room, 1100); H = Math.round(Math.min(innerHeight * .68, W * .66)); }
+    f.style.width = W + 'px'; f.style.height = H + 'px'; f.style.transform = '';
+    box.style.width = W + 'px'; box.style.height = H + 'px';
   });
 }
 addEventListener('resize', fit);
