@@ -19,10 +19,30 @@ function show() {
     });
   });
   document.body.classList.toggle('at-home', page.id === 'home');
+  fit(); // size the frames first: some sites lay themselves out once, at load
+  // load the live site only once its page is on screen and laid out
+  setTimeout(() => page.querySelectorAll('iframe[data-src]').forEach(f => { if (!f.src) { fit(); f.src = f.dataset.src; } }), 150);
   links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + page.id));
   if (small.matches && page.id !== 'home') page.scrollIntoView();
   else scrollTo(0, 0);
 }
+// live sites: desktop sites render at 1280 wide and are scaled down to fit;
+// the Door app renders at phone size. On phones, both just fill the width.
+function fit() {
+  document.querySelectorAll('.page.on .site').forEach(box => {
+    const f = box.firstElementChild;
+    const availW = Math.min(box.parentElement.clientWidth - 40, 980);
+    let W, H, s;
+    if (small.matches) { W = box.parentElement.clientWidth - 36; H = Math.round(innerHeight * .78); s = 1; }
+    else if (box.classList.contains('phone')) { W = 390; H = 844; s = Math.min(innerHeight * .74 / H, 1); }
+    else { W = 1280; H = 800; s = Math.min(availW / W, innerHeight * .68 / H, 1); }
+    f.style.width = W + 'px'; f.style.height = H + 'px'; f.style.transform = `scale(${s})`;
+    box.style.width = Math.round(W * s) + 'px'; box.style.height = Math.round(H * s) + 'px';
+  });
+}
+addEventListener('resize', fit);
 addEventListener('hashchange', show);
+// tapping the project you're already on still takes you to it
+links.forEach(a => a.addEventListener('click', () => { if (a.getAttribute('href') === location.hash) setTimeout(show); }));
 show();
 }

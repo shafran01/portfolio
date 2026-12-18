@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sasha Shafran</title>
-<meta name="claude:search" content="Portfolio of Sasha Shafran, design and creative based in New York. Minimal white site: a list of projects on the left in small bold type and a black and white photo of an empty indoor pool on the home page. Projects: 2B Management, Rapha Elbaz, SFCREATIVE, Delancey and Greene, Maison Anand 999, Door, Yuval Elbaz, DEMO, The Blank Page Magazine, 16 Johns, Venus, Church, Painting, Contact.">
+<meta name="claude:search" content="Portfolio of Sasha Shafran, design and creative based in New York. Minimal white site: a list of projects on the left in small bold type and a full-screen looping video on the home page. Projects: Door, YU, DEMO (live, playable in the page), The Blank Page Magazine, 16 Johns, Venus, 2B Management, Rapha Elbaz, SFCREATIVE, Maison Anand 999, Painting, Contact.">
 <meta name="description" content="Sasha Shafran — design and creative, NYC.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23002fa7'/></svg>">
@@ -18,21 +18,19 @@
 <nav class="list" aria-label="Work">
   <a class="me" href="#">Sasha Shafran</a>
   <ul>
+    <li><a href="#door">Door</a></li>
+    <li><a href="#yu">YU</a></li>
+    <li><a href="#demo">DEMO</a></li>
+  </ul>
+  <ul>
     <li><a href="#blank-page">The Blank Page Magazine</a></li>
     <li><a href="#16-johns">16 Johns</a></li>
     <li><a href="#venus">Venus</a></li>
-    <li><a href="#church">Church</a></li>
-  </ul>
-  <ul>
-    <li><a href="#door">Door</a></li>
-    <li><a href="#yuval-elbaz">Yuval Elbaz</a></li>
-    <li><a href="#demo">DEMO</a></li>
   </ul>
   <ul>
     <li><a href="#2b-management">2B Management</a></li>
     <li><a href="#rapha-elbaz">Rapha Elbaz</a></li>
     <li><a href="#sfcreative">SFCREATIVE</a></li>
-    <li><a href="#delancey-greene">Delancey &amp; Greene</a></li>
     <li><a href="#maison-anand">Maison Anand 999</a></li>
   </ul>
   <ul>
@@ -43,59 +41,45 @@
 
 <main>
   <section class="page home on" id="home" aria-label="Home">
-    <img src="img/pool.webp" width="1600" height="1077" alt="Black and white photograph of an empty indoor swimming pool">
+    <video class="bg" src="video/bg.mp4" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
+  </section>
+
+  <section class="page" id="door" aria-label="Door">
+    <div class="site phone" style="background-image:url(img/door-list.webp)"><iframe data-src="https://door-iota.vercel.app" title="Door, live"></iframe></div>
+    <div class="cap"><p><b>Door</b> <span>App, brand, code</span></p><p class="note">How long the line is at New York clubs tonight, reported by the people standing in it. I designed and built it.</p><p><a href="https://door-iota.vercel.app" target="_blank" rel="noopener">Open the app ↗</a></p></div>
+  </section>
+
+  <section class="page" id="yu" aria-label="YU">
+    <div class="site desk" style="background-image:url(img/web-yuval.webp)"><iframe data-src="https://shafran01.github.io/yuval-elbaz-site/" title="YU, live"></iframe></div>
+    <div class="cap"><p><b>YU</b> <span>Website, design and code</span></p><p class="note">A site for a children’s therapist, in English and Hebrew. Warm and simple, made for parents to read.</p><p><a href="https://shafran01.github.io/yuval-elbaz-site/" target="_blank" rel="noopener">Visit ↗</a></p></div>
+  </section>
+
+  <section class="page" id="demo" aria-label="DEMO">
+    <div class="site desk" style="background-image:url(img/web-demo.webp)"><iframe data-src="https://shafran01.github.io/DEMO/" title="DEMO, live"></iframe></div>
+    <div class="cap"><p><b>DEMO</b> <span>Web game, identity, code</span></p><p class="note">Four exercises in governing yourself, then someone hands you a party to hate. A browser game I designed and built.</p><p><a href="https://shafran01.github.io/DEMO/" target="_blank" rel="noopener">Play ↗</a></p></div>
   </section>
 
   <section class="page" id="blank-page" aria-label="The Blank Page Magazine">
     <div class="work">
-      <img src="img/blank-covers.webp" width="1400" height="906" alt="Ten covers of The Blank Page Magazine" loading="lazy">
+      <a class="out" href="https://www.theblankpagemagazine.com/4-simon-baker" target="_blank" rel="noopener"><img src="img/blank-covers.webp" width="1400" height="906" alt="Covers of The Blank Page Magazine" loading="lazy"></a>
     </div>
-    <p class="cap"><b>The Blank Page Magazine</b> Ten issues, editorial design</p>
+    <div class="cap"><p><b>The Blank Page Magazine</b> <span>Ten issues</span></p><p class="note">A magazine of art, identity and emotion, directed by photographer Eric James Guillemain. I designed all ten issues, made the social media for each release and maintain the website. Sold at Bookmarc in the West Village.</p><p><a href="https://www.theblankpagemagazine.com/4-simon-baker" target="_blank" rel="noopener">See the issues ↗</a></p></div>
   </section>
 
   <section class="page" id="16-johns" aria-label="16 Johns">
-    <div class="work">
+    <div class="work wrap">
+      <video src="video/johns.mp4" width="1280" height="720" muted loop playsinline autoplay preload="none" aria-label="16 Johns film"></video>
       <img src="img/johns-strip.webp" width="1242" height="802" alt="16 Johns" loading="lazy">
       <img src="img/johns-spread.webp" width="799" height="517" alt="16 Johns book pages" loading="lazy">
     </div>
-    <p class="cap"><b>16 Johns</b> Art direction, book</p>
+    <div class="cap"><p><b>16 Johns</b> <span>Art direction, book</span></p><p class="note">John, after the song “John” by Desireless, stands for people, events and experiences. I directed the series and designed the book of all sixteen, published in a limited edition.</p></div>
   </section>
 
   <section class="page" id="venus" aria-label="Venus">
     <div class="work">
       <img src="img/venus.webp" width="612" height="792" alt="Venus poster" loading="lazy">
     </div>
-    <p class="cap"><b>Venus</b> Poster</p>
-  </section>
-
-  <section class="page" id="church" aria-label="Church">
-    <div class="work">
-      <img src="img/church.webp" width="1050" height="1400" alt="Church poster" loading="lazy">
-    </div>
-    <p class="cap"><b>Church</b> Poster</p>
-  </section>
-
-  <section class="page" id="door" aria-label="Door">
-    <div class="work">
-      <img src="img/door-list.webp" width="693" height="1499" alt="Door: tonight's line times by club" loading="lazy">
-      <img src="img/door-venue.webp" width="693" height="1499" alt="Door: a club's live line" loading="lazy">
-      <img src="img/door-line.webp" width="693" height="1499" alt="Door: the in-line timer with the gold knob" loading="lazy">
-    </div>
-    <p class="cap"><b>Door</b> App, brand, code · <a href="https://door-iota.vercel.app" target="_blank" rel="noopener">door-iota.vercel.app ↗</a></p>
-  </section>
-
-  <section class="page" id="yuval-elbaz" aria-label="Yuval Elbaz">
-    <div class="work">
-      <img src="img/web-yuval.webp" width="1280" height="800" alt="Yuval Elbaz website" loading="lazy">
-    </div>
-    <p class="cap"><b>Yuval Elbaz</b> Website, design and code · <a href="https://shafran01.github.io/yuval-elbaz-site/" target="_blank" rel="noopener">Visit ↗</a></p>
-  </section>
-
-  <section class="page" id="demo" aria-label="DEMO">
-    <div class="work">
-      <img src="img/web-demo.webp" width="1280" height="800" alt="DEMO website" loading="lazy">
-    </div>
-    <p class="cap"><b>DEMO</b> Web experience, identity and code · <a href="https://shafran01.github.io/DEMO/" target="_blank" rel="noopener">Visit ↗</a></p>
+    <div class="cap"><p><b>Venus</b> <span>Poster</span></p><p class="note">After the Venus of Hohle Fels: how the figure of femininity has changed over time, and what it still stands for.</p></div>
   </section>
 
   <section class="page" id="2b-management" aria-label="2B Management">
@@ -103,7 +87,7 @@
       <video src="video/2b-1.mp4" width="360" height="640" muted loop playsinline autoplay preload="none" aria-label="2B Management story"></video>
       <video src="video/2b-2.mp4" width="360" height="640" muted loop playsinline autoplay preload="none" aria-label="2B Management story"></video>
     </div>
-    <p class="cap"><b>2B Management</b> Social media content</p>
+    <div class="cap"><p><b>2B Management</b> <span>Social media</span></p><p class="note">As content creator I curated and edited their social media around the work of photographers including Luigi &amp; Iango, Matthew Brookes and Ellen von Unwerth.</p></div>
   </section>
 
   <section class="page" id="rapha-elbaz" aria-label="Rapha Elbaz">
@@ -111,26 +95,15 @@
       <video src="video/rapha.mp4" width="708" height="1280" muted loop playsinline autoplay preload="none" aria-label="Rapha Elbaz Reel"></video>
       <img src="img/rapha-profile.webp" width="647" height="1400" alt="Rapha Elbaz Instagram profile" loading="lazy">
     </div>
-    <p class="cap"><b>Rapha Elbaz</b> Instagram management, Reels</p>
+    <div class="cap"><p><b>Rapha Elbaz</b> <span>Instagram, Reels</span></p><p class="note">I ran his Instagram: content strategy, Reels and visuals that grew organic engagement and reach.</p></div>
   </section>
 
   <section class="page" id="sfcreative" aria-label="SFCREATIVE">
     <div class="work">
       <video src="video/sfc-1.mp4" width="480" height="854" muted loop playsinline autoplay preload="none" aria-label="SFCREATIVE video"></video>
       <video src="video/sfc-2.mp4" width="480" height="854" muted loop playsinline autoplay preload="none" aria-label="SFCREATIVE video"></video>
-      <img src="img/sfc-grid.webp" width="234" height="500" alt="SFCREATIVE Instagram grid" loading="lazy">
     </div>
-    <p class="cap"><b>SFCREATIVE</b> Social media, newsletters</p>
-  </section>
-
-  <section class="page" id="delancey-greene" aria-label="Delancey &amp; Greene">
-    <div class="work">
-      <img src="img/dg-reawakening.webp" width="800" height="800" alt="Delancey &amp; Greene post" loading="lazy">
-      <img src="img/dg-sleeping.webp" width="800" height="800" alt="Delancey &amp; Greene post" loading="lazy">
-      <img src="img/dg-giants.webp" width="800" height="800" alt="Delancey &amp; Greene post" loading="lazy">
-      <img src="img/dg-hatoum.webp" width="800" height="800" alt="Delancey &amp; Greene post" loading="lazy">
-    </div>
-    <p class="cap"><b>Delancey &amp; Greene</b> Social media design</p>
+    <div class="cap"><p><b>SFCREATIVE</b> <span>Social media, newsletters</span></p><p class="note">For a creative agency: social media content and newsletters, made end to end, showing their talent’s projects.</p></div>
   </section>
 
   <section class="page" id="maison-anand" aria-label="Maison Anand 999">
@@ -140,21 +113,21 @@
       <img src="img/anand-coins.webp" width="406" height="720" alt="Maison Anand 999 gold coins" loading="lazy">
       <img src="img/anand-madonna.webp" width="587" height="800" alt="Madonna wearing Anand Jewels" loading="lazy">
     </div>
-    <p class="cap"><b>Maison Anand 999</b> Logotype, content, website</p>
+    <div class="cap"><p><b>Maison Anand 999</b> <span>Logotype, video, website</span></p><p class="note">As content creator and designer I made the logotype, graphic videos and animations, and built the website. Their jewelry has been worn by Madonna.</p><p><a href="https://www.maisonanand999.com/" target="_blank" rel="noopener">See the website ↗</a></p></div>
   </section>
 
   <section class="page" id="painting" aria-label="Painting">
     <div class="work wrap">
-      <img src="img/pt-dog.webp" width="542" height="647" alt="Painting" loading="lazy">
-      <img src="img/pt-pink.webp" width="635" height="799" alt="Painting" loading="lazy">
-      <img src="img/pt-red.webp" width="634" height="800" alt="Painting" loading="lazy">
-      <img src="img/pt-figures.webp" width="599" height="799" alt="Painting" loading="lazy">
-      <img src="img/pt-star1.webp" width="599" height="799" alt="Painting" loading="lazy">
-      <img src="img/pt-star2.webp" width="599" height="799" alt="Painting" loading="lazy">
-      <img src="img/pt-parrot.webp" width="506" height="627" alt="Painting" loading="lazy">
-      <img src="img/pt-chick.webp" width="630" height="613" alt="Painting" loading="lazy">
+      <figure><img src="img/pt-star1.webp" width="599" height="799" alt="Star 1" loading="lazy"><figcaption>Star 1, acrylic on wood</figcaption></figure>
+      <figure><img src="img/pt-star2.webp" width="599" height="799" alt="Star 2" loading="lazy"><figcaption>Star 2, acrylic on wood</figcaption></figure>
+      <figure><img src="img/pt-red.webp" width="634" height="800" alt="Untitled" loading="lazy"><figcaption>Untitled, acrylic on canvas</figcaption></figure>
+      <figure><img src="img/pt-pink.webp" width="635" height="799" alt="Untitled" loading="lazy"><figcaption>Untitled, acrylic on canvas</figcaption></figure>
+      <figure><img src="img/pt-figures.webp" width="599" height="799" alt="MIM-104 Patriot" loading="lazy"><figcaption>MIM-104 Patriot, acrylic on canvas</figcaption></figure>
+      <figure><img src="img/pt-dog.webp" width="542" height="647" alt="Dog" loading="lazy"><figcaption>Dog, acrylic on canvas</figcaption></figure>
+      <figure><img src="img/pt-parrot.webp" width="506" height="627" alt="Parrot" loading="lazy"><figcaption>Parrot, acrylic on canvas</figcaption></figure>
+      <figure><img src="img/pt-chick.webp" width="630" height="613" alt="Chick" loading="lazy"><figcaption>Chick, acrylic on canvas</figcaption></figure>
     </div>
-    <p class="cap"><b>Painting</b></p>
+    <div class="cap"><p><b>Painting</b></p></div>
   </section>
 
   <section class="page contact" id="contact" aria-label="Contact">
