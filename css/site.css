@@ -154,7 +154,7 @@ figcaption{margin-top:8px;font:500 12px/1.3 var(--body);color:var(--mute)}
 .print h3{font-size:22px;font-weight:700;font-stretch:106%;margin-bottom:6px}
 .print p{color:#333;max-width:44ch}
 @media (min-width:760px){
-  .print{grid-template-columns:repeat(4,1fr)}
+  .print{grid-template-columns:repeat(3,1fr)}
   .print .p-wide{grid-column:1/-1;display:grid;grid-template-columns:1.6fr 1fr;gap:0 40px;align-items:end}
   .print .p-wide img{grid-row:1/4;margin:0}
   .print article:not(.p-wide) img{aspect-ratio:4/5;object-fit:cover}
