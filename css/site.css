@@ -18,6 +18,7 @@ img,video{display:block}
 .list{position:fixed;left:0;top:0;bottom:0;width:var(--side);padding:22px 24px;overflow:auto}
 .me{display:block;margin-bottom:28px}
 .list ul+ul{margin-top:16px}
+.list a{white-space:nowrap}
 .list a:hover,.list a.on{color:var(--blue)}
 
 /* pages */
