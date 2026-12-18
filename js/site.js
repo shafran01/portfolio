@@ -38,6 +38,8 @@ function fit() {
     else { W = 1280; H = 800; s = Math.min(availW / W, innerHeight * .68 / H, 1); }
     f.style.width = W + 'px'; f.style.height = H + 'px'; f.style.transform = `scale(${s})`;
     box.style.width = Math.round(W * s) + 'px'; box.style.height = Math.round(H * s) + 'px';
+    // screens shown beside a live phone app match its height
+    if (!small.matches) box.parentElement.querySelectorAll(':scope > img').forEach(i => { i.style.maxHeight = 'none'; i.style.height = Math.round(H * s) + 'px'; });
   });
 }
 addEventListener('resize', fit);
