@@ -30,12 +30,16 @@ main{margin-left:var(--side);min-height:100vh}
 .page.home{position:fixed;inset:0;z-index:0;padding:0;min-height:0}
 .home img{width:100%;height:100%;object-fit:cover}
 .list{z-index:2}
-.at-home .list{color:#fff;mix-blend-mode:difference}
+.at-home .list{color:#fff;text-shadow:0 0 14px rgba(0,0,0,.45),0 1px 2px rgba(0,0,0,.35)}
+.at-home .list a:hover{color:#fff;opacity:.7}
+.home img{filter:brightness(.82)}
 
 /* work */
 .work{display:flex;align-items:flex-end;gap:22px}
 .work>*{flex:0 1 auto;width:auto;height:auto;max-width:100%;max-height:min(56vh,460px);background:#f4f4f4}
 .work>video{max-height:min(48vh,400px)}
+.work.wrap{flex-wrap:wrap;align-items:flex-end;row-gap:22px}
+.work.wrap>*{max-height:min(38vh,300px)}
 .cap{margin-top:12px;font-weight:600;font-size:11.5px;color:var(--mute)}
 .cap b{color:var(--ink);margin-right:8px}
 .cap a{color:var(--ink);border-bottom:1px solid currentColor}
