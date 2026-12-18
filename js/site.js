@@ -18,6 +18,7 @@ function show() {
       if (p2) p2.catch(() => { v.controls = true; });
     });
   });
+  document.body.classList.toggle('at-home', page.id === 'home');
   links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + page.id));
   if (small.matches && page.id !== 'home') page.scrollIntoView();
   else scrollTo(0, 0);

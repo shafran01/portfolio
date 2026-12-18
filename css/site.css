@@ -26,9 +26,10 @@ main{margin-left:var(--side);min-height:100vh}
 .page.on{display:flex}
 
 /* home: the pool */
-.home figure{margin:auto;width:min(760px,100%);text-align:center}
-.home img{width:100%;height:auto}
-.home figcaption{margin-top:14px;font-weight:600;font-size:11px;color:var(--ink)}
+.page.home{position:fixed;inset:0;z-index:0;padding:0;min-height:0}
+.home img{width:100%;height:100%;object-fit:cover}
+.list{z-index:2}
+.at-home .list{color:#fff;mix-blend-mode:difference}
 
 /* work */
 .work{display:flex;align-items:flex-end;gap:22px}
@@ -46,11 +47,11 @@ main{margin-left:var(--side);min-height:100vh}
 
 /* phones */
 @media (max-width:760px){
-  .list{position:static;width:auto;padding:18px 18px 8px}
+  .list{position:relative;width:auto;padding:18px 18px 8px}
   .me{margin-bottom:16px}
   main{margin-left:0;min-height:0}
   .page{min-height:0;padding:28px 18px 48px;justify-content:flex-start}
-  .home figure{width:100%}
+  .page.home{padding:0;min-height:0}
   .work{flex-direction:column;align-items:flex-start;gap:14px}
   .work>*{max-height:none;width:100%;height:auto}
   .work>video{width:min(100%,280px)}
