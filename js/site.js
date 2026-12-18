@@ -9,7 +9,7 @@ function show() {
   pages.forEach(p => {
     const on = p === page;
     p.classList.toggle('on', on);
-    p.querySelectorAll('video').forEach(v => {
+    p.querySelectorAll('video:not(.bg)').forEach(v => {
       if (!on) return v.pause();
       v.muted = true;
       if (v.preload === 'none') { v.preload = 'auto'; v.load(); }
@@ -45,4 +45,27 @@ addEventListener('hashchange', show);
 // tapping the project you're already on still takes you to it
 links.forEach(a => a.addEventListener('click', () => { if (a.getAttribute('href') === location.hash) setTimeout(show); }));
 show();
+
+// home background: cross-fade the end of the clip into its start, so the loop has no jump
+const [bgA, bgB] = document.querySelectorAll('.home .bg');
+if (bgB) {
+  bgA.loop = false;
+  let front = bgA, back = bgB;
+  const FADE = 0.9;
+  const tick = () => {
+    const home = bgA.closest('.page').classList.contains('on');
+    if (!home) { if (!front.paused) { bgA.pause(); bgB.pause(); } return; }
+    if (front.paused) front.play().catch(() => {});
+    if (front.duration && front.currentTime > front.duration - FADE && back.paused) {
+      back.currentTime = 0;
+      back.play().catch(() => {});
+      back.style.opacity = 1; front.style.opacity = 0;
+      const old = front; front = back; back = old;
+      setTimeout(() => old.pause(), FADE * 1000 + 100);
+    }
+  };
+  // if anything ever stops it, start again
+  [bgA, bgB].forEach(v => v.addEventListener('ended', () => { if (v === front) { v.currentTime = 0; v.play().catch(() => {}); } }));
+  setInterval(tick, 100);
+}
 }
